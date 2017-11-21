@@ -23,12 +23,15 @@ The application was developed and tested on system with following applications:
 9. repeate step 7 and 8 for all charts 
 10. save the profile e.g. name = newatlas
 
+![mobac screenshot](https://github.com/stevo01/SeaChartCreator/blob/master/documents/pictures/MobacSelectMaps.PNG?raw=true)
+
 note: the atlas will be stored in a xml file located in the mobac software directory (e.g. "C:\tools\Mobile Atlas Creator 2.0.0\mobac-profile-newatlas.xml").
  
 ### execute python script to generate the KAP files
-cd c:\tools\SeeChartCreator
-C:\tools\SeaChartCreator>c:\tools\Python35\python.exe seamapcreator.py -i "c:\tools\Mobile Atlas Creator 2.0.0\mobac-profile-newatlas.xml"
+`cd c:\tools\SeeChartCreator`
+`C:\tools\SeaChartCreator>c:\tools\Python35\python.exe seamapcreator.py -i "c:\tools\Mobile Atlas Creator 2.0.0\mobac-profile-newatlas.xml"`
 
 ### load and check the generated kap files in openCPN  
-1. select Options -> sea charts -> chart files and add directory "c:\tools\..."
- 
+1. select Options -> sea charts -> chart files and add directory "C:\tools\SeaChartCreator\work\kap"
+![select charts](https://github.com/stevo01/SeaChartCreator/blob/master/documents/pictures/OpenCPN_SelectCharts.PNG?raw=true) 
+2: enjoy the created charts
